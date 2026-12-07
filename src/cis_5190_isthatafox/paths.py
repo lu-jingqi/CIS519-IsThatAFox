@@ -1,7 +1,7 @@
-"""Where a pipeline round reads and writes.
+"""Output directory configuration for each pipeline run.
 
-Inputs that every round shares stay where the validation stage put them. Everything a round produces goes to its
-own `ROUND` folders, so the validation-stage files directly under `data/`, `results/` and `runs/` are never rewritten.
+Shared inputs (golden folds, sitemap catalog, Wayback cache) live at the top level of `data/`; generated pools,
+samples, results, and logs are isolated under `ROUND` (`v2/`) so earlier artifacts are not overwritten.
 """
 
 from pathlib import Path

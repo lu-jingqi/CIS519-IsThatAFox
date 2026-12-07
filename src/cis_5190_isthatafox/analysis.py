@@ -2,7 +2,7 @@
 
 Run from the repository root: `uv run --locked python -m cis_5190_isthatafox.analysis cms drift sections paired gap`.
 `cms` and `drift` train models; `sections`, `paired` and `gap` only read what `cli cv`, `train` and `encoders fit`
-left in `runs/v2/` (`gap` also reads the validation stage's files, as a check against its leaderboard score).
+left in `runs/v2/` (`gap` also reads earlier-round checkpoints if present to check against prior leaderboard scores).
 Every table lands in `results/v2/` for the report and `plots.py`.
 """
 
@@ -23,7 +23,7 @@ from .paths import DATA, RESULTS, RUNS, TRAIN_CSV
 
 VARIANTS = ("url_train_4.8k", "+aligned_15k", "+aligned_30k", "+aligned_60k", "+unaligned_30k")
 FINALISTS = ("+aligned_30k", "+aligned_60k")  # the two candidate training sets of the final model
-OLD_OOF = "runs/oof_+aligned_{}_small.csv"  # the validation stage's runs, read as a check of `gap`
+OLD_OOF = "runs/oof_+aligned_{}_small.csv"  # earlier-round runs, read as a check of `gap`
 GAP_CASES = (  # checkpoint, data folder, sample its ELECTRA saw, sample its n-gram saw, out-of-fold margins
     ("model.pt", Path("data"), "30k", "60k", OLD_OOF.format("30k")),  # scored 0.974 on the leaderboard
     ("runs/model_aligned_30k_small.pt", Path("data"), "30k", "30k", OLD_OOF.format("30k")),

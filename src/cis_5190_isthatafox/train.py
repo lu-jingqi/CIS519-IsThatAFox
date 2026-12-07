@@ -1,4 +1,4 @@
-"""Pillar 3 training: 5-fold CV of both branches, OOF-calibrated fusion, full-data multi-seed training, fp16 export.
+"""Hybrid model training: 5-fold CV of both branches, OOF-calibrated fusion, full-data multi-seed training, and fp16 export.
 
 Run from the repository root, where the submission's `model.py` lives: `python -m cis_5190_isthatafox.train
 [--extra-csv data/v2/train_aligned_30k.csv] [--metrics-out results/v2/metrics.csv]`.
@@ -259,7 +259,7 @@ def main() -> None:
     parser.add_argument("--num-seeds", type=int, default=DEFAULT_NUM_SEEDS, help="ELECTRA models to average")
     parser.add_argument("--epochs", type=int, default=6)
     parser.add_argument("--lr", type=float, default=1e-4)
-    parser.add_argument("--dummy-mb", type=int, default=0, help="optional fp16 padding MiB for Gate 1 size check")
+    parser.add_argument("--dummy-mb", type=int, default=0, help="optional fp16 padding MiB for upload size testing")
     parser.add_argument("--metrics-out", help="upsert CV rows into this CSV, e.g. results/v2/metrics.csv")
     parser.add_argument("--out", help="checkpoint path (default: runs/v2/model_<variant>_<arch>x<seeds>.pt)")
     args = parser.parse_args()

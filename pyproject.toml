@@ -1,10 +1,12 @@
 [project]
 name = "cis-5190-isthatafox"
 version = "0.1.0"
-description = "Add your description here"
+description = "Fox News vs. NBC News classification from masked URL slugs (CIS 4190/5190 Project B)"
 readme = "README.md"
 authors = [
-    { name = "jingqilu" }
+    { name = "Jingqi Lu" },
+    { name = "Xinyuan Liang" },
+    { name = "Chenfeng Diao" },
 ]
 requires-python = ">=3.11"
 dependencies = [
