@@ -1,0 +1,20 @@
+model               official_baseline  tfidf_lr  ...  electra_small  hybrid
+regime                                           ...                       
+1_raw_slug                     0.7446    0.8162  ...         0.8406  0.8558
+2_no_apostrophe                0.7373    0.8081  ...         0.8296  0.8477
+3_no_cms_artifacts             0.7165    0.7821  ...         0.7942  0.8154
+
+[3 rows x 5 columns]
+cms: 344 s
+model                 crc32_ngram  ...  tfidf_lr
+period                             ...          
+2023-H2                    0.8205  ...    0.7300
+2024-H1                    0.8400  ...    0.7665
+2024-H2                    0.8715  ...    0.8240
+2025-H1                    0.8955  ...    0.8440
+2025-H2\n(In-Period)       0.9245  ...    0.8830
+2026-H1                    0.9045  ...    0.8445
+2026-Q3                    0.9100  ...    0.8520
+
+[7 rows x 5 columns]
+drift: 67 s

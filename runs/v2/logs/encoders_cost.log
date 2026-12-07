@@ -1,0 +1,8 @@
+
+       branch    params      cpu_s
+  crc32_ngram   2097154   0.636993
+electra_small  13549314  12.733561
+ electra_base 109483778  98.569903
+   bert_small  17489154  13.951691
+roberta_large 355361794 383.410310
+cost: 34 s

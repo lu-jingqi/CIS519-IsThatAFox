@@ -1,0 +1,21 @@
+                                    mean     std
+data_variant   model                            
+url_train_4.8k official_baseline  0.7446  0.0120
+               tfidf_lr           0.8162  0.0117
+                                  mean     std
+data_variant model                            
++aligned_15k official_baseline  0.8190  0.0089
+             tfidf_lr           0.8579  0.0060
+                                  mean     std
+data_variant model                            
++aligned_30k official_baseline  0.8362  0.0180
+             tfidf_lr           0.8706  0.0056
+                                  mean     std
+data_variant model                            
++aligned_60k official_baseline  0.8433  0.0069
+             tfidf_lr           0.8838  0.0096
+                                    mean     std
+data_variant   model                            
++unaligned_30k official_baseline  0.8162  0.0151
+               tfidf_lr           0.8531  0.0111
+cv: 237 s

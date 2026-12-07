@@ -1,0 +1,192 @@
+{
+  "url_train": {
+    "rows": 4800,
+    "month_source": {
+      "FoxNews": {
+        "sitemap": 1970,
+        "unmatched": 282,
+        "wayback": 120
+      },
+      "NBC": {
+        "sitemap": 2391,
+        "unmatched": 34,
+        "rcna": 3
+      }
+    },
+    "streams": {
+      "FoxNews": {
+        "article": 1970,
+        "liveblog": 122
+      },
+      "NBC": {
+        "article": 826,
+        "video": 825,
+        "select": 423,
+        "slideshow": 205,
+        "election": 112
+      }
+    },
+    "main_window": [
+      "2023-01",
+      "2025-11"
+    ],
+    "hedge_window": [
+      "2025-12",
+      "2026-10"
+    ],
+    "months_with_1pct_or_more": {
+      "FoxNews": {
+        "2023-12": 0.2656,
+        "2024-01": 0.2,
+        "2025-08": 0.0789,
+        "2025-09": 0.1761,
+        "2025-10": 0.1421,
+        "2025-11": 0.0852
+      },
+      "NBC": {
+        "2023-01": 0.0297,
+        "2023-08": 0.0434,
+        "2023-11": 0.0355,
+        "2024-03": 0.0363,
+        "2024-12": 0.0384,
+        "2025-01": 0.0376,
+        "2025-03": 0.0288,
+        "2025-04": 0.0418,
+        "2025-07": 0.1157,
+        "2025-08": 0.1065,
+        "2025-09": 0.1132,
+        "2025-10": 0.1019,
+        "2025-11": 0.0426
+      }
+    }
+  },
+  "streams": {
+    "crawl_pool": {
+      "FoxNews": {
+        "article": 191329,
+        "liveblog": 979
+      },
+      "NBC": {
+        "article": 69160,
+        "video": 25425,
+        "select": 3645,
+        "slideshow": 2133,
+        "election": 398
+      }
+    },
+    "train_aligned_15k": {
+      "FoxNews": {
+        "article": 7113,
+        "liveblog": 387
+      },
+      "NBC": {
+        "article": 2748,
+        "video": 2482,
+        "select": 1361,
+        "slideshow": 637,
+        "election": 272
+      }
+    },
+    "train_aligned_30k": {
+      "FoxNews": {
+        "article": 14227,
+        "liveblog": 773
+      },
+      "NBC": {
+        "article": 5705,
+        "video": 4935,
+        "select": 2727,
+        "slideshow": 1270,
+        "election": 363
+      }
+    },
+    "train_aligned_60k": {
+      "FoxNews": {
+        "article": 29021,
+        "liveblog": 979
+      },
+      "NBC": {
+        "article": 13064,
+        "video": 10780,
+        "select": 3645,
+        "slideshow": 2114,
+        "election": 397
+      }
+    },
+    "train_unaligned_30k": {
+      "FoxNews": {
+        "article": 14923,
+        "liveblog": 77
+      },
+      "NBC": {
+        "article": 10367,
+        "video": 3726,
+        "select": 532,
+        "slideshow": 320,
+        "election": 55
+      }
+    }
+  },
+  "tvd_to_url_train": {
+    "crawl_pool": {
+      "FoxNews": {
+        "section": 0.0661,
+        "month": 0.8684,
+        "content_type": 0.0532
+      },
+      "NBC": {
+        "section": 0.2996,
+        "month": 0.64,
+        "content_type": 0.3409
+      }
+    },
+    "train_aligned_15k": {
+      "FoxNews": {
+        "section": 0.0025,
+        "month": 0.1501,
+        "content_type": 0.0067
+      },
+      "NBC": {
+        "section": 0.0185,
+        "month": 0.1472,
+        "content_type": 0.0255
+      }
+    },
+    "train_aligned_30k": {
+      "FoxNews": {
+        "section": 0.0027,
+        "month": 0.1613,
+        "content_type": 0.0068
+      },
+      "NBC": {
+        "section": 0.0207,
+        "month": 0.1783,
+        "content_type": 0.0398
+      }
+    },
+    "train_aligned_60k": {
+      "FoxNews": {
+        "section": 0.0191,
+        "month": 0.3622,
+        "content_type": 0.0257
+      },
+      "NBC": {
+        "section": 0.0924,
+        "month": 0.4397,
+        "content_type": 0.1043
+      }
+    },
+    "train_unaligned_30k": {
+      "FoxNews": {
+        "section": 0.0667,
+        "month": 0.8699,
+        "content_type": 0.0532
+      },
+      "NBC": {
+        "section": 0.307,
+        "month": 0.6356,
+        "content_type": 0.3457
+      }
+    }
+  }
+}

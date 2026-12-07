@@ -1,0 +1,35 @@
+question,folds,before,after,acc_before,acc_after,gained,lost,p_value
+aligned vs unaligned sampling,0-4,official_baseline @ +unaligned_30k,official_baseline @ +aligned_30k,0.81625,0.83625,407,311,0.00038499784997716476
+more crawled rows,0-4,official_baseline @ url_train_4.8k,official_baseline @ +aligned_15k,0.7445833333333334,0.8189583333333333,627,270,1.916960386896912e-33
+more crawled rows,0-4,official_baseline @ +aligned_15k,official_baseline @ +aligned_30k,0.8189583333333333,0.83625,290,207,0.00022780042456489667
+more crawled rows,0-4,official_baseline @ +aligned_30k,official_baseline @ +aligned_60k,0.83625,0.8433333333333334,250,216,0.1262493362715946
+aligned vs unaligned sampling,0-4,tfidf_lr @ +unaligned_30k,tfidf_lr @ +aligned_30k,0.853125,0.870625,323,239,0.0004531302925337525
+more crawled rows,0-4,tfidf_lr @ url_train_4.8k,tfidf_lr @ +aligned_15k,0.81625,0.8579166666666667,381,181,2.1582076204734227e-17
+more crawled rows,0-4,tfidf_lr @ +aligned_15k,tfidf_lr @ +aligned_30k,0.8579166666666667,0.870625,172,111,0.00034472275481381713
+more crawled rows,0-4,tfidf_lr @ +aligned_30k,tfidf_lr @ +aligned_60k,0.870625,0.88375,174,111,0.0002276212670621923
+aligned vs unaligned sampling,0-4,crc32_ngram @ +unaligned_30k,crc32_ngram @ +aligned_30k,0.864375,0.8820833333333333,285,200,0.00013172004758131944
+more crawled rows,0-4,crc32_ngram @ url_train_4.8k,crc32_ngram @ +aligned_15k,0.8416666666666667,0.865625,319,204,5.610970065691882e-07
+more crawled rows,0-4,crc32_ngram @ +aligned_15k,crc32_ngram @ +aligned_30k,0.865625,0.8820833333333333,171,92,1.2690597120762586e-06
+more crawled rows,0-4,crc32_ngram @ +aligned_30k,crc32_ngram @ +aligned_60k,0.8820833333333333,0.8902083333333334,145,106,0.016289988896691986
+aligned vs unaligned sampling,0-4,electra_small @ +unaligned_30k,electra_small @ +aligned_30k,0.886875,0.8997916666666667,231,169,0.0022482081044708055
+more crawled rows,0-4,electra_small @ url_train_4.8k,electra_small @ +aligned_15k,0.849375,0.886875,330,150,1.356623771549509e-16
+more crawled rows,0-4,electra_small @ +aligned_15k,electra_small @ +aligned_30k,0.886875,0.8997916666666667,163,101,0.00016317217483239498
+more crawled rows,0-4,electra_small @ +aligned_30k,electra_small @ +aligned_60k,0.8997916666666667,0.908125,143,103,0.01274011827911323
+aligned vs unaligned sampling,0-4,hybrid @ +unaligned_30k,hybrid @ +aligned_30k,0.8954166666666666,0.90375,210,170,0.045286981400180476
+more crawled rows,0-4,hybrid @ url_train_4.8k,hybrid @ +aligned_15k,0.8625,0.8933333333333333,295,147,1.6906527816332448e-12
+more crawled rows,0-4,hybrid @ +aligned_15k,hybrid @ +aligned_30k,0.8933333333333333,0.90375,136,86,0.000963416059185833
+more crawled rows,0-4,hybrid @ +aligned_30k,hybrid @ +aligned_60k,0.90375,0.91125,119,83,0.01359503941721217
+fusion vs one branch,0-4,crc32_ngram @ +aligned_30k,hybrid @ +aligned_30k,0.8820833333333333,0.90375,229,125,3.529414350984833e-08
+fusion vs one branch,0-4,electra_small @ +aligned_30k,hybrid @ +aligned_30k,0.8997916666666667,0.90375,80,61,0.129257663577583
+fusion vs one branch,0-4,crc32_ngram @ +aligned_60k,hybrid @ +aligned_60k,0.8902083333333334,0.91125,210,109,1.6520839138383393e-08
+fusion vs one branch,0-4,electra_small @ +aligned_60k,hybrid @ +aligned_60k,0.908125,0.91125,72,57,0.21756125383946115
+2 seeds vs 1 seed,0-4,"electra_small, 1 seed @ +aligned_30k",electra_small @ +aligned_30k,0.8933333333333333,0.8997916666666667,91,60,0.014359642888005304
+2 seeds vs 1 seed,0-4,"hybrid of electra_small, 1 seed @ +aligned_30k",hybrid @ +aligned_30k,0.904375,0.90375,48,51,0.8408215252256425
+"base vs small, 1 seed each",0-4,"electra_small, 1 seed @ +aligned_30k","electra_base, 1 seed @ +aligned_30k",0.8933333333333333,0.9075,226,158,0.0006100659426686262
+base vs our small x 2,0-4,electra_small @ +aligned_30k,"electra_base, 1 seed @ +aligned_30k",0.8997916666666667,0.9075,188,151,0.05039303036087261
+"base vs small, 1 seed each",0-4,"hybrid of electra_small, 1 seed @ +aligned_30k","hybrid of electra_base, 1 seed @ +aligned_30k",0.904375,0.9108333333333334,155,124,0.07229593171431904
+base vs our small x 2,0-4,hybrid @ +aligned_30k,"hybrid of electra_base, 1 seed @ +aligned_30k",0.90375,0.9108333333333334,150,116,0.04283351727440309
+"base vs small, 1 seed each",1-4,"electra_small, 1 seed @ +aligned_30k","electra_base, 1 seed @ +aligned_30k",0.8966145833333333,0.9044270833333333,161,131,0.0895061211871608
+base vs our small x 2,1-4,electra_small @ +aligned_30k,"electra_base, 1 seed @ +aligned_30k",0.90390625,0.9044270833333333,129,127,0.9501808900638599
+"base vs small, 1 seed each",1-4,"hybrid of electra_small, 1 seed @ +aligned_30k","hybrid of electra_base, 1 seed @ +aligned_30k",0.90703125,0.9080729166666667,109,105,0.8375731060432168
+base vs our small x 2,1-4,hybrid @ +aligned_30k,"hybrid of electra_base, 1 seed @ +aligned_30k",0.9057291666666667,0.9080729166666667,104,95,0.5707535104620824

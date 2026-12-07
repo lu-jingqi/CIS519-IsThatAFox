@@ -1,0 +1,4 @@
+num_examples: 4800
+avg_infer_ms: 3.545
+total_infer_s: 17.018
+accuracy: 0.999583

@@ -1,0 +1,108 @@
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  37%|███▋      | 143/389 [00:00<00:00, 1419.54it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2571.94it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: runs/hf_cache/FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+roberta_large lr 2e-05 fold 0: 0.9125 in 628 s
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 152/389 [00:00<00:00, 1516.02it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2477.34it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: runs/hf_cache/FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+roberta_large lr 1e-05 fold 0: 0.9073 in 631 s
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 146/389 [00:00<00:00, 1447.33it/s]Loading weights:  75%|███████▍  | 291/389 [5:00:01<1:58:56, 72.82s/it]Loading weights: 100%|██████████| 389/389 [5:00:01<00:00, 46.28s/it]  
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: runs/hf_cache/FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+roberta_large lr 2e-05 fold 1: 0.8958 in 637 s
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  37%|███▋      | 144/389 [00:00<00:00, 1436.29it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2445.17it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: runs/hf_cache/FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+roberta_large lr 2e-05 fold 2: 0.8938 in 637 s
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 138/389 [00:00<00:00, 1371.22it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2507.93it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: runs/hf_cache/FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+roberta_large lr 2e-05 fold 3: 0.8917 in 667 s
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [-5:00:01<00:00, -0.02it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: runs/hf_cache/FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+roberta_large lr 2e-05 fold 4: 0.9052 in 672 s

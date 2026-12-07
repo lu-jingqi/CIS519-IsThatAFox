@@ -1,0 +1,10 @@
+                  acc         infer_ms        
+                 mean     std     mean     std
+model                                         
+crc32_ngram    0.8644  0.0134   0.0752  0.0066
+electra_small  0.8869  0.0024   1.7131  0.0465
+hybrid         0.8954  0.0052   1.7883  0.0446
+cross-validation: 464 s
+fusion (w1, w2, b): [0.3148, 0.2503, -0.2751]
+runs/v2/model_+unaligned_30k_smallx2.pt: 56.7 MiB, accuracy on its own training rows 0.9960
+total: 567 s

@@ -1,0 +1,10 @@
+label,content_type,url_train,crawl_pool,train_aligned_15k,train_aligned_30k,train_aligned_60k,train_unaligned_30k
+FoxNews,article,1970,191329,7113,14227,29021,14923
+FoxNews,liveblog,122,979,387,773,979,77
+FoxNews,unlisted,280,0,0,0,0,0
+NBC,article,826,69160,2748,5705,13064,10367
+NBC,election,112,398,272,363,397,55
+NBC,select,423,3645,1361,2727,3645,532
+NBC,slideshow,205,2133,637,1270,2114,320
+NBC,unlisted,37,0,0,0,0,0
+NBC,video,825,25425,2482,4935,10780,3726

@@ -1,0 +1,11 @@
+dataset,label,dated_rows,tvd_section,tvd_month,tvd_content_type,hedge_share
+crawl_pool,FoxNews,192308,0.0661,0.8684,0.0532,0.1795
+crawl_pool,NBC,100761,0.2996,0.64,0.3409,0.1986
+train_aligned_15k,FoxNews,7500,0.0025,0.1501,0.0067,0.1497
+train_aligned_15k,NBC,7500,0.0185,0.1472,0.0255,0.144
+train_aligned_30k,FoxNews,15000,0.0027,0.1613,0.0068,0.1595
+train_aligned_30k,NBC,15000,0.0207,0.1783,0.0398,0.1535
+train_aligned_60k,FoxNews,30000,0.0191,0.3622,0.0257,0.3115
+train_aligned_60k,NBC,30000,0.0924,0.4397,0.1043,0.3882
+train_unaligned_30k,FoxNews,15000,0.0667,0.8699,0.0532,0.1813
+train_unaligned_30k,NBC,15000,0.307,0.6356,0.3457,0.1948
