@@ -8,7 +8,7 @@ and figures, and the submitted model. Every command below runs from this folder.
 ## Environment setup with uv
 
 Use Python **3.11**, as specified in `.python-version`. Dependencies are declared
-in `pyproject.toml` and pinned in `uv.lock`.
+in `pyproject.toml`.
 
 ### 1. Install uv
 
